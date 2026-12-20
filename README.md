@@ -1,6 +1,4 @@
-<div align="center">
-  <img src="./banner.svg" alt="Ali Hassan Banner" width="100%" />
-</div>
+
 
 <p align="center">
   <img src="./Banner.jpeg" alt="Ali Hassan Banner" width="100%" />
