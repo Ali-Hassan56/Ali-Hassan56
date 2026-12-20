@@ -20,6 +20,11 @@
 ![](https://streak-stats.demolab.com/?user=Ali-Hassan56&theme=radical&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Ali-Hassan56&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
+<!-- Snake Game Repo View -->
+<div align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+</div>
+
 ---
 [![](https://komarev.com/ghpvc/?username=Ali-Hassan56&icon=0&color=0)](https://visitcount.itsvg.in)
 
