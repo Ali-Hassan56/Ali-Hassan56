@@ -24,3 +24,7 @@
 [![](https://komarev.com/ghpvc/?username=Ali-Hassan56&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<!-- Auto-playing Game Animation -->
+<div align="center">
+  <img src="./game.gif" alt="Game animation" width="100%" />
+</div>
