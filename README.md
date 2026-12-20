@@ -1,3 +1,11 @@
+<p align="center">
+  <img src="./banner.png" alt="Ali Hassan Banner" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=Aspiring+Data+Scientist+%F0%9F%A4%96;Machine+Learning+Engineer+%E2%9A%99%EF%B8%8F;Turning+Raw+Data+into+Real+Insights+%F0%9F%92%A1" alt="Typing Animation" />
+</p>
+
 # 💫 About Me:
 🎓CS undergraduate,End-to-end Data Science projects, Machine Learning models, and solving real-world business problems using data.<br>📈Data Science projects, Machine Learning applications, and real-world data-driven problem-solving projects.<br>🤖Advanced Machine Learning, Feature Engineering, Model Evaluation, and Deep Learning.<br>📊I have learned and practiced these technologies :Python, SQL, Pandas, NumPy, Exploratory Data Analysis, Data Visualization, and Machine Learning.<br>⚡I enjoy turning raw data into meaningful insights and solving real-world problems through data.               <br>📍Pakistan · 🎯 Targeting DS / ML internships,Jobs and Freelancing..          
 
